@@ -21,5 +21,9 @@ Ce projet consiste à développer une application web pour faciliter la gestion 
 ## Structure du projet
 - `public/` : fichiers publics
 - `src/` : code source de l'application Frontend
+  ## Installation
+```bash
+npm install
+npm run dev
 
 ESSMINE Hayat
